@@ -1,24 +1,18 @@
-# Hey, I'm Mariam.
+<img src="assets/studio-banner.svg" width="100%" alt="Mariam Khalid — Building things out of curiosity." />
 
-**Building things out of curiosity.**
-
-I'm a developer and MSc Business Informatics student interested in product development, creative software and applied research.
-
-I enjoy turning everyday problems and interesting ideas into useful digital experiences — from desktop companions and browser extensions to interactive learning platforms and business intelligence systems.
+I'm a developer and MSc Business Informatics student interested in product development, creative software and applied research. I enjoy turning everyday problems and interesting ideas into useful digital experiences.
 
 ## Selected projects
 
-| Project | Description |
-| --- | --- |
-| [Pyro](https://github.com/mariamkhalid01/pyro) | An illustrated productivity companion for macOS. |
-| [SlidesBuzz](https://github.com/mariamkhalid01/slides-buzz) | Turning static presentations into interactive learning experiences. |
-| [HR Process Mining](https://github.com/mariamkhalid01/hrms) | Exploring business processes through event logs and data-driven insights. |
-| [Promptify](https://github.com/mariamkhalid01/promptify) | A browser extension for reusable AI prompting workflows. |
-| [CMS Renamer](https://github.com/mariamkhalid01/cms-renamer) | A small utility that makes academic file management easier. |
+<a href="https://github.com/mariamkhalid01/pyro"><img src="assets/studio-pyro.svg" width="48%" alt="Pyro — macOS productivity companion" /></a>
+<a href="https://github.com/mariamkhalid01/slides-buzz"><img src="assets/studio-slides-buzz.svg" width="48%" alt="SlidesBuzz — interactive learning" /></a>
+<a href="https://github.com/mariamkhalid01/hrms"><img src="assets/studio-hrms.svg" width="48%" alt="HR Process Mining — process analytics" /></a>
+<a href="https://github.com/mariamkhalid01/promptify"><img src="assets/studio-promptify.svg" width="48%" alt="Promptify — reusable AI prompts" /></a>
+<a href="https://github.com/mariamkhalid01/cms-renamer"><img src="assets/studio-cms-renamer.svg" width="48%" alt="CMS Renamer — academic file management" /></a>
 
 ## Currently exploring
 
-Creative software · AI agents · Human-computer interaction · Business informatics
+`Creative software` · `AI agents` · `Human-computer interaction` · `Business informatics`
 
 ---
 
