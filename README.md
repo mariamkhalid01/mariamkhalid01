@@ -1,25 +1,18 @@
-# Hey, I'm Mariam.
+# Mariam Khalid
 
-**Building things out of curiosity.**
+Teaching Assistant & MSc Business Informatics Student
 
-I'm a developer and MSc Business Informatics student interested in product development, creative software and applied research.
+I am interested in software development, product design and applied research.
 
-I enjoy turning everyday problems and interesting ideas into useful digital experiences — from desktop companions and browser extensions to interactive learning platforms and business intelligence systems.
+I enjoy questioning how things work, exploring alternatives and bringing ideas to life. Sometimes that leads to a useful product, sometimes to an experiment, and sometimes to more questions.
 
-## Selected projects
+This is where I build, explore and document what I learn.
 
-| Project | Description |
-| --- | --- |
-| [Pyro](https://github.com/mariamkhalid01/pyro) | An illustrated productivity companion for macOS. |
-| [SlidesBuzz](https://github.com/mariamkhalid01/slides-buzz) | Turning static presentations into interactive learning experiences. |
-| [HR Process Mining](https://github.com/mariamkhalid01/hrms) | Exploring business processes through event logs and data-driven insights. |
-| [Promptify](https://github.com/mariamkhalid01/promptify) | A browser extension for reusable AI prompting workflows. |
-| [CMS Renamer](https://github.com/mariamkhalid01/cms-renamer) | A small utility that makes academic file management easier. |
+### Current explorations
 
-## Currently exploring
+- **Unbait** — What if we experienced YouTube without visual and social engagement cues?
+- **Chess & Chance** — What happens when randomness is introduced into a deterministic strategy game?
 
-Creative software · AI agents · Human-computer interaction · Business informatics
+### Beyond development
 
----
-
-[Portfolio](https://mariamkhalid-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mariam-khalid-a0015a21a)
+Interested in human decision-making, emerging technologies, game mechanics and the relationship between design and behaviour.
