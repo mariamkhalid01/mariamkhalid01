@@ -1,6 +1,4 @@
-# Mariam Khalid
-
-Teaching Assistant & MSc Business Informatics Student
+## Teaching Assistant & MSc Business Informatics Student
 
 I am interested in software development, product design and applied research.
 
